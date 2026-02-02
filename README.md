@@ -1,11 +1,11 @@
-# 🎥 NoteTube AI  
+# 🎥 QuizTube AI  
 **Turn YouTube Educational Videos into Smart Notes & Quizzes using AI**
 
 ---
 
 ## 📌 Project Overview
 
-**NoteTube AI** is an AI-powered Streamlit web application that converts **educational YouTube videos** into **concise study notes**, **downloadable PDFs & PPTs**, and **interactive quizzes**.
+**QuizTube AI** is an AI-powered Streamlit web application that converts **educational YouTube videos** into **concise study notes**, **downloadable PDFs & PPTs**, and **interactive quizzes**.
 
 The application automatically:
 - Extracts YouTube video transcripts
